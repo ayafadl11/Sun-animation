@@ -1,0 +1,46 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.main{
+    height: 100vh;
+    background-image: linear-gradient( orange, red,black) ;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    position: relative;
+    overflow: hidden;
+}
+
+.sun{
+    width: 150px;
+    height: 150px;
+    background-color: yellow;
+    border-radius: 50%;
+    position: absolute;
+    animation-name: sunset ;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: forwards;
+    animation-direction: alternate-reverse;
+
+    bottom: -200px;
+}
+
+@keyframes sunset{
+    0%{
+        bottom: -150px;
+        opacity: 0.3;
+        
+    }
+
+    100%{
+        bottom: 250px;
+        box-shadow: 0 0 50px 20px yellow;
+        opacity: 1;
+    
+    }
+
+}
